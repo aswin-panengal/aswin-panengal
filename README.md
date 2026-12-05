@@ -1,3 +1,3 @@
 # Aswin Panengal
 
-[![Animated Church Street crowd from my portfolio](./assets/church-street.gif)](https://www.aswinpanengal.me/)
+[![ASCII portrait of Aswin holding a MacBook, surrounded by animated tech logos](./assets/aswin-ascii-stack.gif)](https://www.aswinpanengal.me/)
